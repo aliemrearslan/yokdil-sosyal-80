@@ -1,0 +1,24 @@
+{
+  "name": "YÖKDİL Sosyal 80+ Cep Asistanı",
+  "short_name": "YÖKDİL 80+",
+  "description": "iPhone uyumlu YÖKDİL Sosyal Kelime, Gramer, Soru Bankası ve Hatırlatmalar cep uygulaması.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F2F4F8",
+  "theme_color": "#1B365D",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
