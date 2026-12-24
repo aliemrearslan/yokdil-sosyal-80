@@ -1,24 +1,36 @@
 {
-  "name": "YÖKDİL Sosyal 80+ Cep Asistanı",
+  "name": "Arslanoğlu • YÖKDİL Sosyal 80+ Cep Asistanı",
   "short_name": "YÖKDİL 80+",
-  "description": "iPhone uyumlu YÖKDİL Sosyal Kelime, Gramer, Soru Bankası ve Hatırlatmalar cep uygulaması.",
+  "description": "Arslanoğlu Group — iPhone & iPad uyumlu YÖKDİL Sosyal Kelime, Makale, Gramer, Video Ders ve Soru Bankası uygulaması.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#F2F4F8",
+  "background_color": "#0C0A09",
   "theme_color": "#1B365D",
-  "orientation": "portrait",
+  "orientation": "any",
   "icons": [
     {
       "src": "icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
       "src": "icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

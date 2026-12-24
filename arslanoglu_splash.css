@@ -1,0 +1,158 @@
+/* ARSLANOĞLU GROUP — SEÇENEK 1 (KÜKREYEN ASLAN ŞOK DALGASI) WEB SPLASH CSS */
+#arslanoglu-splash {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 40%, #1C1917 0%, #0C0A09 62%, #000000 100%);
+  color: #F8FAFC;
+  z-index: 999999;
+  transition: opacity 0.38s ease;
+  padding: 24px;
+  text-align: center;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+#arslanoglu-splash.ag-hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+#arslanoglu-splash .ag-stage {
+  position: relative;
+  width: 156px;
+  height: 156px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+#arslanoglu-splash .ag-wave {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2.5px solid rgba(250, 204, 21, 0.85);
+  opacity: 0;
+  pointer-events: none;
+}
+#arslanoglu-splash .ag-wave.w1 { animation: agShock 1.15s 0.65s cubic-bezier(.15,.85,.35,1) both; }
+#arslanoglu-splash .ag-wave.w2 { border-color: rgba(217, 119, 6, 0.68); animation: agShock 1.25s 0.82s cubic-bezier(.15,.85,.35,1) both; }
+#arslanoglu-splash .ag-wave.w3 { border-color: rgba(253, 230, 138, 0.45); animation: agShock 1.35s 0.98s cubic-bezier(.15,.85,.35,1) both; }
+
+#arslanoglu-splash .ag-logo-box {
+  position: relative;
+  width: 142px;
+  height: 142px;
+  border-radius: 30px;
+  overflow: hidden;
+  border: 2px solid rgba(212, 175, 55, 0.9);
+  box-shadow: 0 0 28px rgba(212, 175, 55, 0.35);
+  animation: agRoarSurge 1.85s cubic-bezier(.22,1,.36,1) both;
+  background: #0C0A09;
+}
+#arslanoglu-splash .ag-logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+#arslanoglu-splash .ag-eye {
+  position: absolute;
+  top: 34%;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #FFFBEB 0%, #FACC15 48%, rgba(245, 158, 11, 0) 76%);
+  animation: agEyeFlash 1.5s 0.1s ease-out both;
+}
+#arslanoglu-splash .ag-eye.left { left: 39.5%; }
+#arslanoglu-splash .ag-eye.right { left: 53.5%; }
+#arslanoglu-splash .ag-shimmer {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 48px;
+  background: linear-gradient(90deg, transparent, rgba(254, 240, 138, 0.58), transparent);
+  animation: agGoldShimmer 1.05s 1.0s ease-in-out both;
+}
+#arslanoglu-splash .ag-title {
+  font-size: 20px;
+  font-weight: 900;
+  color: #FDE68A;
+  letter-spacing: 0.18em;
+  animation: agTitleReveal 0.8s 0.78s cubic-bezier(.22,1,.36,1) both;
+}
+#arslanoglu-splash .ag-subtitle {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #F8FAFC;
+  animation: agFadeUp 0.65s 1.05s ease-out both;
+}
+#arslanoglu-splash .ag-desc {
+  margin-top: 6px;
+  font-size: 11.5px;
+  color: #A8A29E;
+  margin-bottom: 26px;
+  animation: agFadeUp 0.65s 1.15s ease-out both;
+}
+#arslanoglu-splash .ag-bar-track {
+  width: 184px;
+  height: 4px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+#arslanoglu-splash .ag-bar-fill {
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #B45309, #FACC15, #FEF08A);
+  animation: agBarFill 2.1s 0.1s cubic-bezier(.4,0,.2,1) forwards;
+}
+#arslanoglu-splash .ag-foot {
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  color: rgba(253, 230, 138, 0.55);
+  font-weight: 700;
+}
+
+@keyframes agRoarSurge {
+  0%   { transform: scale(0.72); opacity: 0; filter: brightness(0.7); }
+  35%  { transform: scale(1.0); opacity: 1; filter: brightness(1.0); }
+  46%  { transform: scale(1.09) rotate(-1.2deg); filter: brightness(1.32) drop-shadow(0 0 22px rgba(245, 195, 70, 0.85)); }
+  52%  { transform: scale(1.07) rotate(1.3deg); }
+  58%  { transform: scale(1.08) rotate(-1.0deg); }
+  64%  { transform: scale(1.05) rotate(0.7deg); }
+  100% { transform: scale(1.0) rotate(0deg); opacity: 1; filter: brightness(1.0); }
+}
+@keyframes agShock {
+  0%   { transform: scale(0.65); opacity: 0; }
+  20%  { opacity: 0.9; }
+  100% { transform: scale(2.15); opacity: 0; }
+}
+@keyframes agEyeFlash {
+  0%, 38% { opacity: 0; transform: scale(0.3); }
+  48%     { opacity: 1; transform: scale(1.4); }
+  68%     { opacity: 0.85; transform: scale(1.0); }
+  100%    { opacity: 0; transform: scale(0.4); }
+}
+@keyframes agGoldShimmer {
+  0%   { transform: translateX(-160%) skewX(-24deg); opacity: 0; }
+  20%  { opacity: 1; }
+  100% { transform: translateX(280%) skewX(-24deg); opacity: 0; }
+}
+@keyframes agTitleReveal {
+  0%   { opacity: 0; letter-spacing: 0.38em; transform: translateY(10px); }
+  100% { opacity: 1; letter-spacing: 0.18em; transform: translateY(0); }
+}
+@keyframes agFadeUp {
+  0%   { opacity: 0; transform: translateY(12px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes agBarFill {
+  0%   { width: 0%; }
+  100% { width: 100%; }
+}
